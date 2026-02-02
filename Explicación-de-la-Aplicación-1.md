@@ -1,4 +1,5 @@
-**Flujo Operativo**: Del Cliente a la Confirmación
+# Explicación de la Aplicación (Página 1/2)
+Flujo Operativo: Del Cliente a la Confirmación
 
 1. Identificación y Apertura de Mesa
 Al iniciar la jornada, el camarero visualiza la HomeScreen con todos los pedidos activos. Para abrir un nuevo servicio:
