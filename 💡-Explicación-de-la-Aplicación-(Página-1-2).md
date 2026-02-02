@@ -1,6 +1,3 @@
-
-# 💡 Explicación de la Aplicación (Página 1/2)
-
 **Flujo Operativo**: Del Cliente a la Confirmación
 
 1. Identificación y Apertura de Mesa
