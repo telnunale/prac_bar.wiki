@@ -24,7 +24,7 @@ Si deseas subir la aplicación a **Google Play Store**, necesitas generar un **A
 flutter build appbundle --release
 ```
 
-Antes de la distribución, deberás crear una cuenta desarrollador en [[Google Play Console](https://play.google.com/console/)](https://play.google.com/console/), firmar la aplicación con un keystore y completar los datos de la ficha del juego (nombre, descripción, iconos y screenshots).
+Antes de la distribución, deberás crear una cuenta desarrollador en la Play Store, firmar la aplicación con un keystore y completar los datos de la ficha del juego (nombre, descripción, iconos y screenshots).
 
 ---
 
