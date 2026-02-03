@@ -1,5 +1,5 @@
 
-📑 Índice
+# Índice
 
 
 [Descripción de la Aplicación 1](https://github.com/telnunale/prac_bar/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n-1)
