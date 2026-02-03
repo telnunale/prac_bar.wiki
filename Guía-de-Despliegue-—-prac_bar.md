@@ -80,7 +80,7 @@ buildTypes {
 }
 ```
 
-### 1.6. Publicar en Google Play Store
+### Publicar en Google Play Store
 
 1. **Crear cuenta de desarrollador** en [[Google Play Console](https://play.google.com/console)](https://play.google.com/console) (pago único de $25)
 2. **Crear nueva aplicación** y completar:
