@@ -94,10 +94,6 @@ buildTypes {
 4. **Completar el cuestionario de contenido**
 5. **Enviar a revisión**
 
-**Tiempo de revisión:** Generalmente 1-3 días.
-
----
-
 ---
 
 ## 2. Despliegue en iOS
