@@ -145,12 +145,13 @@ Algunas opciones comunes de hosting para la versión web son:
 - **Vercel / Netlify**: permiten conectar un repositorio Git y desplegar automáticamente al hacer push.
 - **GitHub Pages**: opción gratuita muy sencilla para proyectos pequeños.
 
-Para Firebase Hosting, el flujo es:
+# Pasos para Desplegar en Vercel
 
-```bash
-firebase init hosting
-# Selecciona build/web como directorio público
-firebase deploy
-```
+1. Subir el proyecto a GitHub
+2. Desde Vercel tenemos la opción de conectarnos a GitHub
+3. Seleccionamos el repositorio y lo importamos
+4. Pulsamos el botón **Deploy**
+5. Con eso nos generará una URL para acceder a nuestro proyecto
+
 
 
