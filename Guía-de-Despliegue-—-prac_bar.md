@@ -153,5 +153,4 @@ firebase init hosting
 firebase deploy
 ```
 
-> **Nota:** al desplegar en web, verifica que la aplicación no depende de funcionalidades exclusivas de móvil (como permisos de cámara o ubicación) sin haber habilitado sus alternativas web correspondientes.
 
