@@ -1,6 +1,6 @@
 # Explicación de la Aplicación (Página 2/2)
 
-## Lógica de Control y Resumen de Gestión
+Lógica de Control y Resumen de Gestión
 Más allá de la simple toma de datos, la aplicación aplica reglas de negocio para asegurar que la información sea coherente.
 
 ## 3. El Módulo de "Ver Resumen"
