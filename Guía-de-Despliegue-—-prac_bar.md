@@ -24,7 +24,79 @@ Si deseas subir la aplicación a **Google Play Store**, necesitas generar un **A
 flutter build appbundle --release
 ```
 
-Antes de la distribución, deberás crear una cuenta desarrollador en la Play Store, firmar la aplicación con un keystore y completar los datos de la ficha del juego (nombre, descripción, iconos y screenshots).
+
+**Ubicación del archivo:**
+```
+build/app/outputs/bundle/release/app-release.aab
+```
+
+### 1.5. Firma de la Aplicación (Release)
+
+Para distribuir la aplicación necesitas firmarla digitalmente.
+
+#### Paso 1: Crear un Keystore
+```bash
+keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA \
+  -keysize 2048 -validity 10000 -alias upload
+```
+
+Guarda bien la contraseña, ¡la necesitarás siempre!
+
+#### Paso 2: Configurar la firma en el proyecto
+
+Crea el archivo `android/key.properties`:
+```properties
+storePassword=TU_CONTRASEÑA_STORE
+keyPassword=TU_CONTRASEÑA_KEY
+keyAlias=upload
+storeFile=/ruta/completa/a/upload-keystore.jks
+```
+
+#### Paso 3: Modificar `android/app/build.gradle`
+
+Añade antes del bloque `android`:
+```gradle
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+```
+
+Dentro del bloque `android`, añade:
+```gradle
+signingConfigs {
+    release {
+        keyAlias keystoreProperties['keyAlias']
+        keyPassword keystoreProperties['keyPassword']
+        storeFile keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+        storePassword keystoreProperties['storePassword']
+    }
+}
+buildTypes {
+    release {
+        signingConfig signingConfigs.release
+    }
+}
+```
+
+### 1.6. Publicar en Google Play Store
+
+1. **Crear cuenta de desarrollador** en [[Google Play Console](https://play.google.com/console)](https://play.google.com/console) (pago único de $25)
+2. **Crear nueva aplicación** y completar:
+   - Nombre de la aplicación: `prac_bar`
+   - Categoría: Productividad / Negocios
+   - Descripción corta y larga
+   - Iconos (512x512 px)
+   - Screenshots (mínimo 2, máximo 8)
+   - Política de privacidad (URL)
+3. **Subir el AAB** en "Producción" o "Prueba interna/cerrada"
+4. **Completar el cuestionario de contenido**
+5. **Enviar a revisión**
+
+**Tiempo de revisión:** Generalmente 1-3 días.
+
+---
 
 ---
 
