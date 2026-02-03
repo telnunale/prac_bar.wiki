@@ -147,7 +147,7 @@ Algunas opciones comunes de hosting para la versión web son:
 
 # Pasos para Desplegar en Vercel
 
-1. Subir el proyecto a GitHub
+1. Subir la carpeta web generada a un repositorio de GitHub
 2. Desde Vercel tenemos la opción de conectarnos a GitHub
 3. Seleccionamos el repositorio y lo importamos
 4. Pulsamos el botón **Deploy**
