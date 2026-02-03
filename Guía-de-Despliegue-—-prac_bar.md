@@ -30,7 +30,7 @@ flutter build appbundle --release
 build/app/outputs/bundle/release/app-release.aab
 ```
 
-### 1.5. Firma de la Aplicación (Release)
+### Firma de la Aplicación (Release)
 
 Para distribuir la aplicación necesitas firmarla digitalmente.
 
