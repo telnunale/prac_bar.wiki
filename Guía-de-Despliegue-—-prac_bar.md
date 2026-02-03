@@ -145,7 +145,7 @@ Algunas opciones comunes de hosting para la versión web son:
 - **Vercel / Netlify**: permiten conectar un repositorio Git y desplegar automáticamente al hacer push.
 - **GitHub Pages**: opción gratuita muy sencilla para proyectos pequeños.
 
-# Pasos para Desplegar en Vercel
+### Pasos para Desplegar en Vercel
 
 1. Subir la carpeta web generada a un repositorio de GitHub
 2. Desde Vercel tenemos la opción de conectarnos a GitHub
