@@ -3,7 +3,7 @@
 ## Lógica de Control y Resumen de Gestión
 Más allá de la simple toma de datos, la aplicación aplica reglas de negocio para asegurar que la información sea coherente.
 
-## ### 3. El Módulo de "Ver Resumen"
+## 3. El Módulo de "Ver Resumen"
 Antes de que un pedido sea grabado permanentemente en el sistema, el camarero tiene la opción de acceder a la pantalla de Detalles del Pedido. Esta etapa es crucial por tres razones:
 
 Verificación de Integridad: Permite repasar con el cliente su pedido (nº de mesa, productos y precios unitarios).
