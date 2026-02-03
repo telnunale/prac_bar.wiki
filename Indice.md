@@ -1,10 +1,12 @@
 
 📑 Índice
 
-[Descripción de la Aplicación 1] (https://github.com/telnunale/prac_bar/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n-1)
 
-[Descripción de la Aplicación 2] (https://github.com/telnunale/prac_bar/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n-2)
+[Descripción de la Aplicación 1](https://github.com/telnunale/prac_bar/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n-1)
 
-[Preguntas Frecuentes (FAQ)] (https://github.com/telnunale/prac_bar/wiki/Preguntas-Frecuentes-(FAQ))
+[Descripción de la Aplicación 2](https://github.com/telnunale/prac_bar/wiki/Explicaci%C3%B3n-de-la-Aplicaci%C3%B3n-2)
 
-[Contacto y Soporte] (https://github.com/telnunale/prac_bar/wiki/Contacto-y-Soporte)
+[Preguntas Frecuentes (FAQ)](https://github.com/telnunale/prac_bar/wiki/Preguntas-Frecuentes-(FAQ))
+
+[Contacto y Soporte](https://github.com/telnunale/prac_bar/wiki/Contacto-y-Soporte)
+
