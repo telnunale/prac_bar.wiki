@@ -112,13 +112,6 @@ El archivo `.ipa` generado se ubica en:
 build/ios/output-ipa/
 ```
 
-Para hacer pruebas en un dispositivo físico sin publicar, puedes usar **Xcode** directamente:
-
-1. Abre el proyecto generado en `ios/Runner.xcodeproj` con Xcode.
-2. Selecciona tu dispositivo físico conectado como destino.
-3. Firma la aplicación con tu cuenta de Apple (en `Signing & Capabilities`).
-4. Pulsa **Run**.
-
 Para publicar en **App Store**, deberás crear un proyecto en la tienda de aplicaciones de Apple, preparar los iconos, screenshots y descripción, y subir el `.ipa` desde Xcode o mediante la herramienta `altool`.
 
 ---
