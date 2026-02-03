@@ -119,7 +119,7 @@ Para hacer pruebas en un dispositivo físico sin publicar, puedes usar **Xcode**
 3. Firma la aplicación con tu cuenta de Apple (en `Signing & Capabilities`).
 4. Pulsa **Run**.
 
-Para publicar en **App Store**, deberás crear un proyecto en [[App Store Connect](https://developer.apple.com/)](https://developer.apple.com/), preparar los iconos, screenshots y descripción, y subir el `.ipa` desde Xcode o mediante la herramienta `altool`.
+Para publicar en **App Store**, deberás crear un proyecto en la tienda de aplicaciones de Apple, preparar los iconos, screenshots y descripción, y subir el `.ipa` desde Xcode o mediante la herramienta `altool`.
 
 ---
 
