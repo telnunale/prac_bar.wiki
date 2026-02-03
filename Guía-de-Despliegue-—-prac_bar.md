@@ -82,7 +82,7 @@ buildTypes {
 
 ### Publicar en Google Play Store
 
-1. **Crear cuenta de desarrollador** en [[Google Play Console](https://play.google.com/console)](https://play.google.com/console) (pago único de $25)
+1. **Crear cuenta de desarrollador** en Play Store
 2. **Crear nueva aplicación** y completar:
    - Nombre de la aplicación: `prac_bar`
    - Categoría: Productividad / Negocios
