@@ -11,3 +11,5 @@
 [Contacto y Soporte](https://github.com/telnunale/prac_bar/wiki/Contacto-y-Soporte)
 
 [Guía de despliegue](https://github.com/telnunale/prac_bar/wiki/Gu%C3%ADa-de-Despliegue-%E2%80%94-prac_bar)
+
+[Feedback](https://github.com/telnunale/prac_bar/wiki/Feedback)
