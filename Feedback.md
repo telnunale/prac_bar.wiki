@@ -1,4 +1,4 @@
-Rubén Fompedriña:https://github.com/Foompe/DI_UD6_P1_Documentar/wiki
+Rubén Fompedriña [DI_UD6_P1_Documentar](https://github.com/Foompe/DI_UD6_P1_Documentar)
 
 1 Ha creado el repositorio correctamente, el readme esta bien explicado indicando tecnologías usadas, descripción etc.
 
@@ -11,7 +11,7 @@ Rubén Fompedriña:https://github.com/Foompe/DI_UD6_P1_Documentar/wiki
 5. 
 
 
-Javier Álvarez https://github.com/javierosky1/Interfaces-T6.1
+Javier Álvarez [Interfaces-T6.1](https://github.com/javierosky1/Interfaces-T6.1)
 
 1. El readme tiene la información que se pide pero lo noto algo falto de información.
 
