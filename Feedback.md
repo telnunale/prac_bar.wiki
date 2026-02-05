@@ -1,6 +1,18 @@
-Rubén fompedriña:https://github.com/Foompe/DI_UD6_P1_Documentar/wiki
+Rubén Fompedriña:https://github.com/Foompe/DI_UD6_P1_Documentar/wiki
+
 1 Ha creado el repositorio correctamente, el readme esta bien explicado indicando tecnologías usadas, descripción etc.
+
 2 Ha hecho comentarios descriptivos de los archivos y métodos más relevantes, creando un doc explicativo y descriptivo. 
+
 3 Ha hecho tooltips de los botones que eran necesarios, tiene validaciones para comprobar si la mesa ya existe, si no tiene nombre, que no permita guardar mesa sin productos. Pero cabe destacar que no tiene un limite de caracteres a la hora poner nombre a la mesa. Tiene snackbar para avisar que que un pedido se ha realizado correctamente.
+
 4 Manual de usuario muy claro con imágenes que aportan un mayor entendimiento del funcionamiento de la aplicación.
+
 5
+
+
+Javier Álvarez https://github.com/javierosky1/Interfaces-T6.1
+
+
+3 
+
