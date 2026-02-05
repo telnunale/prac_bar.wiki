@@ -1,6 +1,6 @@
 Rubén Fompedriña [DI_UD6_P1_Documentar](https://github.com/Foompe/DI_UD6_P1_Documentar)
 
-1 Ha creado el repositorio correctamente, el readme esta bien explicado indicando tecnologías usadas, descripción etc.
+1. Ha creado el repositorio correctamente, el readme esta bien explicado indicando tecnologías usadas, descripción etc.
 
 2. Ha hecho comentarios descriptivos de los archivos y métodos más relevantes, creando un doc explicativo y descriptivo. 
 
@@ -8,7 +8,7 @@ Rubén Fompedriña [DI_UD6_P1_Documentar](https://github.com/Foompe/DI_UD6_P1_Do
 
 4. Manual de usuario muy claro con imágenes que aportan un mayor entendimiento del funcionamiento de la aplicación.
 
-5. 
+5. Guía de despliegue completa y bien explicada.
 
 
 Javier Álvarez [Interfaces-T6.1](https://github.com/javierosky1/Interfaces-T6.1)
@@ -17,7 +17,12 @@ Javier Álvarez [Interfaces-T6.1](https://github.com/javierosky1/Interfaces-T6.1
 
 2. Ha hecho comentarios descriptivos de los archivos y métodos más relevantes, creando un doc explicativo y descriptivo.
 
-3. 
+3. Ha creado algunos tooltips, tiene validaciones a la hora de crear un pedido.
+
+4. Manual de la aplicación bien explicado, con imágenes para mayor entendimiento de la aplicación.
+
+5. La guía de despliegue podría estar mas completa.
+
 
 
 
